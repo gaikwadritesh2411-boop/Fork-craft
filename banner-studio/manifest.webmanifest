@@ -1,0 +1,9 @@
+{
+  "name": "Marathi Banner Studio",
+  "short_name": "Banner Studio",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#100e1a",
+  "theme_color": "#171329",
+  "icons": []
+}
